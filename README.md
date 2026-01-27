@@ -1,12 +1,8 @@
-## Proektna naloga po Praktikum II
-
 
 ## Tema: Vizualizacija in iskanje po zbirki „OPSI“
 
-## Ekipa: Marko Mladenovič, Viktor Nankovski, Jan Mlakar
 
-
-  Naredili smo spletna stran za iskanje skozi podatke povezane s CO2 odtisom vo Slovenije, prevzamene od spletna zbirka "OPSI".
+  Spletna stran za iskanje skozi podatke povezane s CO2 odtisom vo Slovenije, prevzamene od spletna zbirka "OPSI".
 
     https://podatki.gov.si
     
@@ -40,3 +36,4 @@
     $ npm start
     
   
+
