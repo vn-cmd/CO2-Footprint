@@ -1,24 +1,24 @@
 
-## Tema: Vizualizacija in iskanje po zbirki „OPSI“
+## Topic: Visualization and Search in the "OPSI" Dataset
 
 
-  Spletna stran za iskanje skozi podatke povezane s CO2 odtisom vo Slovenije, prevzamene od spletna zbirka "OPSI".
+  This web application allows users to search and visualize data related to Slovenia’s CO2 footprint, sourced from the open data platform "OPSI".
 
     https://podatki.gov.si
     
 
-## Strukturo proekta
+## Project Structure
 
-  Za frontend proekta smo uporabili React js s komponenta Axios.
+  Frontend: Built with React.js, using the Axios component for API requests.
 
-  Za backend smo uporabili Express.js.
- 
-  Podatke smo shranili vo MySQL databazo.
+  Backend: Developed with Express.js.
+
+  Database: Data stored in a MySQL database.
   
 
-## Namestitev
+## Installation
 
-  Ko prenesete spletno strano za zagon morate namestiti React js, Axios, Express.js in MySQL. To naredite s ukaze
+  After cloning the project, install the required dependencies with the following commands:
 
     $ npm install react
   
@@ -29,11 +29,8 @@
     $ npm install mysql
     
  
-## Zagon
+## Running the application
  
-  Spletno stran zaženete s ukazom
+  To start the application, run:
     
     $ npm start
-    
-  
-
