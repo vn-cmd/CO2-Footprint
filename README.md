@@ -7,7 +7,7 @@
     https://podatki.gov.si
     
 
-## Project Structure
+## Tech Stack
 
   Frontend: Built with React.js, using the Axios component for API requests.
 
@@ -34,3 +34,4 @@
   To start the application, run:
     
     $ npm start
+
